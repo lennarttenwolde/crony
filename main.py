@@ -3,7 +3,9 @@ from config import settings
 
 def main():
     print("Hello from crony!")
-    settings.load_config()
+    config = settings.load_config()
+
+    print(config.sites)
 
 
 if __name__ == "__main__":
